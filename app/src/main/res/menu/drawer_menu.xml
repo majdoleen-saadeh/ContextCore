@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Profile" />
+        <item
+            android:id="@+id/nav_contacts"
+            android:icon="@android:drawable/ic_menu_call"
+            android:title="Emergency Contacts" />
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@android:drawable/ic_menu_manage"
+            android:title="Modes Settings" />
+    </group>
+
+    <item android:title="Discoveries">
+        <menu>
+            <item
+                android:id="@+id/nav_saved_places"
+                android:icon="@android:drawable/ic_menu_mapmode"
+                android:title="Saved Places" />
+        </menu>
+    </item>
+</menu>
